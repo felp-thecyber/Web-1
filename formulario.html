@@ -2,136 +2,128 @@
 <html>
 
 <head>
-    <link rel="stylesheet" href="style.css">
-    <title>FORMULÁRIO</title>
+    <tittle>Formulario</tittle>
 </head>
 
 <body>
-    <div class="barra">
-        <ul>
-            <li>
-                <a href="index.html">HOME</a>
-            </li>
-            <li>
-                <a href="listas.html">LISTAS</a>
-            </li>
-            <li>
-                <a href="tabela.html">TABELA</a>
-            </li>
-            <li>
-                <a href="imagem.html">IMAGEM</a>
-            </li>
-        </ul>
-    </div>
-    <h2>Conceitos sobre Formulário no HTML</h2>
-    <p>Esta página possui um resumo sobre os conceitos de formulários do HTML!</p>
+    <ul>
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+        <li>
+            <a href="listas.html">Listas</a>
+        </li>
+        <li>
+            <a href="imagem.html">Imagem</a>
+        </li>
+        <li>
+            <a href="tabelas.html">Tabela</a>
+        </li>
 
-    <h2>Formulário</h2>
-    <div class="cont">
-        <div class="fundo">
+    </ul>
 
+    <h2>Formulario</h2>
+    <form>
+        <div>
+            <label for="nome">Nome: </label>
+            <input type="text">
         </div>
-        <div class="formulario">
-            <form>
-                <div>
-                    <label for="nome">Nome: </label>
-                    <input type="text">
-                </div>
+        <br>
+        <div>
+            <label for="idade">Idade: </label>
+            <input type="number" min="0" max="120">
+        </div>
+        <br>
+        <div>
+            <label for="Usuario">Usuario: </label>
+            <input type="text">
+        </div>
+        <br>
+        <div>
+            <label for="senha">Senha: </label>
+            <input type="password">
+        </div>
+        <br>
+        <div>
+            <label for="DataEvento">Data do Evento</label>
+            <input type="datetime-local">
+        </div>
+        <br>
+        <div>
+            <label for="telefone">Telefone</label>
+            <input type="tel" required placeholder="(xx)xxxxx-xxxx">
+        </div>
+        <br>
+        <div>
+            <label for="peso">Peso: </label>
+            <input type="number" min="0" max="120" step="0.5">
+        </div>
+        <br>
+        <div>
+            <label for="volume">Volume</label>
+            <input type="range" min="0" max="100" step="0.5">
+        </div>
+        <br>
 
-                <br>
+        <div>
+            <fieldset>
+                <p>
 
-                <div>
-                    <label for="idade">Idade</label>
-                    <input type="number" min="0" max="120">
-                </div>
+                <legend>Estado Civil</legend>
 
-                <br>
+                <p>
+                <label for="est-civil"></label>
+                <input name="est-civil" type="radio" value="casado">casado
+                </p> 
 
-                <div>
-                    <label for="usuario">Usuário: </label>
-                    <input type="text">
-                </div>
+                <p>
+                <label for="est-civil"></label>
+                <input name="est-civil" type="radio" value="divorciado">divorciado
+                </p>
 
-                <br>
+                <p>
+                <label for="est-civil"></label>
+                <input name="est-civil" type="radio" value="solteiro">solteiro
+                </p>
 
-                <div>
-                    <label for="senha">Senha: </label>
-                    <input type="password">
-                </div>
+                <p>
+            </fieldset>
+            <div>
+                <fieldset>
+                    <legend>Produtos</legend>
 
-                <br>
-
-                <div>
-                    <label for="dataEvento">Data do Evento: </label>
-                    <input type="datetime-local">
-                </div>
-                <br>
-                <div>
-                    <label for="">
-                        Telefone
-                        <input type="tel" required placeholder="(xx)xxxxx-xxxx">
-                    </label>
-                </div>
-                <div>
-                    <label for="email">
-                        E-mail: <input type="email" name="" id="">
-                    </label>
-                </div>
-                <div>
-                    <label for="peso">
-                        E-mail: <input type="number" min="0" max="200" step="0.25">
-                    </label>
-                </div>
-                <div>
-                    <label for="Volume">
-                        <input type="range" min="0" max="100">
-                    </label>
-                    <div>
-                        <fieldset>
-                            <legend>Estado civil</legend>
-                            <p>
-                                <label>
-                                    <input type="radio" name="Est_civil" value="casado"> Casado :
-                            </p>
-                            <p>
-                                <label>
-                                    <input type="radio" name="Est_civil" value="solteiro"> Solteiro:
-                                </label>
-                            </p>
-                            <p>
-                                <label>
-                                    <input type="radio" name="Est_civil" value="divorciado"> Divorciado:
-                                </label>
-                            </p>
-                        </fieldset>
-                    </div>
-                    <fieldset>
-                        <legend>Produtos</legend>
-                        <p>
-                            <input type="checkbox" name="computador" value="computador"> Computador
-                        </p>
-                        <legend>Produtos</legend>
-                        <p>
-                            <input type="checkbox" name="impressora" value="impressora"> Impressora
-                        </p>
-                        <legend>Produtos</legend>
-                        <p>
-                            <input type="checkbox" name="monitor" value="monitor"> Monitor
-                        </p>
-                    </fieldset>
-                    <div>
+                    <p> 
                         <label>
-                            Deixe sua sugestão 
-                            <textarea cols="30" rows="5"></textarea>
+                            <input type="checkbox" name="computador" value="Computador">Computador
                         </label>
-                    </div>
+                    </p>
 
-                </div>
-                <button type="submit">Enviar</button>
-            </form>
-        </div>
-    </div>
+                    <p> 
+                        <label>
+                            <input type="checkbox" name="impressora" value="Impressora">Impressora
+                        </label>
+                    </p>
+                    
+                    <p> 
+                        <label>
+                            <input type="checkbox" name="monitor" value="monitor">Monitor 
+                        </label>
+                    </p>
 
+                </fieldset>
+            </div>
+            <br>
+
+            <div>
+                <label>
+                    Deixe sua sugestão:<br>
+                    <textarea cols="30" rows="5"></textarea>
+                </label>
+            </div>
+            <br>
+
+        <button type="submit">Enviar</button>
+   </form>
 </body>
 
 </html>
